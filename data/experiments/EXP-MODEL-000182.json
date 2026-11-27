@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-11-27T05:03:44.838487+00:00",
+  "data_version": "2026-11-27",
+  "experiment_id": "EXP-MODEL-000182",
+  "experiment_name": "calibrated_ensemble:v0.5.0",
+  "feature_version": "v0.2.0",
+  "finished_at": "2026-11-27T05:03:44.834914+00:00",
+  "git_commit": "30327ed4fba0015c2e4a29ce38dbc02b37f55a52",
+  "label_version": "v0.3.0",
+  "metadata": {
+    "calibration_rows": 89,
+    "component_weights": {
+      "extra_trees": 0.32879357829512607,
+      "hist_gradient_boosting": 0.3406468904392411,
+      "logistic": 0.33055953126563287
+    },
+    "message": "temporal calibration and weighted ensemble complete",
+    "test_end": "2026-11-27",
+    "test_rows": 149,
+    "test_start": "2026-04-21",
+    "train_end": "2026-04-20",
+    "train_rows": 445,
+    "train_start": "2024-06-19"
+  },
+  "metrics": {
+    "holdout": {
+      "accuracy": 0.5167785234899329,
+      "active_rate": 0.5973154362416108,
+      "brier_score": 0.24745474842041892,
+      "log_loss": 0.6880284422301036,
+      "mean_agreement": 0.9549247118985382,
+      "mean_confidence": 0.0553837955314635,
+      "mean_position": 0.15100671140939598,
+      "positive_rate": 0.4966442953020134,
+      "roc_auc": 0.5972972972972973
+    }
+  },
+  "model_name": "calibrated_ensemble",
+  "model_version": "v0.5.0",
+  "parameters": {},
+  "source_run_id": 182,
+  "source_type": "model",
+  "started_at": "2026-11-27T05:03:44.120349+00:00",
+  "status": "success",
+  "strategy_name": null,
+  "strategy_version": null,
+  "target_symbol": "159558"
+}
