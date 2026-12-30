@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-12-30T03:32:03.232857+00:00",
+  "data_version": "2026-12-30",
+  "experiment_id": "EXP-MODEL-000227",
+  "experiment_name": "logistic_regression:v0.6.1",
+  "feature_version": "v0.2.0",
+  "finished_at": "2026-12-30T03:32:03.229643+00:00",
+  "git_commit": "a874a130460d36eae215d3f0532e6fd7074a2f34",
+  "label_version": "v0.3.0",
+  "metadata": {
+    "feature_count": 11,
+    "message": "chronological holdout complete",
+    "test_end": "2026-12-30",
+    "test_rows": 155,
+    "test_start": "2026-05-19",
+    "train_end": "2026-05-18",
+    "train_rows": 462,
+    "train_start": "2024-06-19"
+  },
+  "metrics": {
+    "holdout": {
+      "accuracy": 0.5935483870967742,
+      "brier_score": 0.24951683264108018,
+      "log_loss": 0.6999789502770841,
+      "positive_rate": 0.4645161290322581,
+      "roc_auc": 0.607429718875502
+    }
+  },
+  "model_name": "logistic_regression",
+  "model_version": "v0.6.1",
+  "parameters": {
+    "random_state": 42,
+    "test_fraction": 0.2
+  },
+  "source_run_id": 227,
+  "source_type": "model",
+  "started_at": "2026-12-30T03:32:03.172899+00:00",
+  "status": "success",
+  "strategy_name": null,
+  "strategy_version": null,
+  "target_symbol": "159558"
+}
