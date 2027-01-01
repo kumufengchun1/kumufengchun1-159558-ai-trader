@@ -1,0 +1,55 @@
+{
+  "created_at": "2027-01-01T03:49:09.460924+00:00",
+  "data_version": "2026-12-31",
+  "experiment_id": "EXP-BACKTEST-000116",
+  "experiment_name": "logistic_long_cash:v0.6.2",
+  "feature_version": "v0.2.0",
+  "finished_at": "2027-01-01T03:49:09.456444+00:00",
+  "git_commit": "2276138d71f2e24d340939734a7e0a7bcd6b6328",
+  "label_version": "v0.3.0",
+  "metadata": {
+    "end_date": "2026-12-31",
+    "message": "expanding walk-forward complete",
+    "retrains": 25,
+    "rows": 498,
+    "start_date": "2024-12-13"
+  },
+  "metrics": {
+    "benchmark": {
+      "annual_volatility": 0.4820825794243228,
+      "cagr": 0.3878792416621475,
+      "max_drawdown": -0.5603499668004,
+      "positive_day_rate": 0.5080321285140562,
+      "sharpe": 0.9198950760874897,
+      "total_return": 0.911234756117902
+    },
+    "strategy": {
+      "annual_volatility": 0.26081666497659056,
+      "cagr": 0.8750994607729004,
+      "exposure": 0.2971887550200803,
+      "max_drawdown": -0.1682449362799041,
+      "positive_day_rate": 0.17670682730923695,
+      "sharpe": 2.5406879860485354,
+      "total_return": 2.4637619656254186,
+      "trades": 178.0,
+      "turnover": 178.0,
+      "win_rate_in_market": 0.5945945945945946
+    }
+  },
+  "model_name": "logistic_regression",
+  "model_version": "v0.6.1",
+  "parameters": {
+    "entry_probability": 0.55,
+    "min_train_rows": 120,
+    "rebalance_rows": 20,
+    "slippage_bps": 2.0,
+    "transaction_cost_bps": 3.0
+  },
+  "source_run_id": 116,
+  "source_type": "backtest",
+  "started_at": "2027-01-01T03:49:09.182071+00:00",
+  "status": "success",
+  "strategy_name": "logistic_long_cash",
+  "strategy_version": "v0.6.2",
+  "target_symbol": "159558"
+}
